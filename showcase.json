@@ -1,6 +1,9 @@
 {
   "name": "Hamurkâr",
-  "role": {"tr": "Konsept çalışma · web sitesi, Reels, reklam seti", "en": "Concept work · website, Reels, ad set"},
+  "role": {
+    "tr": "Konsept çalışma · web sitesi, Reels, reklam seti",
+    "en": "Concept work · website, Reels, ad set"
+  },
   "detail": {
     "tr": "İstanbul'da uydurma bir mahalle fırını ve kafesi için baştan sona kurulan marka. Fikir tek cümle: fırının saati bellidir. Site telefonda ziyaretçinin kendi saatiyle açılır, o an tezgâhta neyin sıcak olduğunu ve sıradaki fırını söyler; ekmek iki dokunuşla ayırtılır, mesaj WhatsApp'ta hazır gelir.",
     "en": "A brand built end to end for an invented neighbourhood bakery-café in Istanbul. One idea: the oven keeps a clock. On a phone the site opens on the visitor's own time, says what is hot on the counter now and what comes out next; a loaf is put aside in two taps and the message arrives ready in WhatsApp."
@@ -8,5 +11,126 @@
   "shot": "showcase/shot.webp",
   "logo": "showcase/logo.svg",
   "plate": "light",
-  "accent": "#F4C542"
+  "accent": "#F4C542",
+  "reels": [
+    {
+      "id": "adiniza-bekler",
+      "title": "Adınıza bekler",
+      "video": "showcase/reels/adiniza-bekler.mp4",
+      "poster": "showcase/reels/adiniza-bekler.webp",
+      "seconds": 13.4
+    },
+    {
+      "id": "firinin-saati",
+      "title": "Fırının saati",
+      "video": "showcase/reels/firinin-saati.mp4",
+      "poster": "showcase/reels/firinin-saati.webp",
+      "seconds": 14.6
+    },
+    {
+      "id": "un-su-tuz",
+      "title": "Un. Su. Tuz.",
+      "video": "showcase/reels/un-su-tuz.mp4",
+      "poster": "showcase/reels/un-su-tuz.webp",
+      "seconds": 13.0
+    }
+  ],
+  "ads": [
+    {
+      "id": "mahalle/saat",
+      "headline": "Fırının saati bellidir",
+      "text": "Fırın günde 6 kez çıkar. Saatleri her gün aynı; kaydırın, görün.",
+      "description": "Kuzguncuk, Üsküdar",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/mahalle/saat__k-0630__carousel_4x5.webp",
+          "placement": "carousel_4x5",
+          "unit": "k-0630"
+        },
+        {
+          "image": "showcase/ads/mahalle/saat__k-0830__carousel_4x5.webp",
+          "placement": "carousel_4x5",
+          "unit": "k-0830"
+        },
+        {
+          "image": "showcase/ads/mahalle/saat__k-1100__carousel_4x5.webp",
+          "placement": "carousel_4x5",
+          "unit": "k-1100"
+        },
+        {
+          "image": "showcase/ads/mahalle/saat__k-1600__carousel_4x5.webp",
+          "placement": "carousel_4x5",
+          "unit": "k-1600"
+        },
+        {
+          "image": "showcase/ads/mahalle/saat__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/mahalle/saat__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "mahalle/ayirt",
+      "headline": "Ekmeğiniz adınıza bekler",
+      "text": "Ekşi mayalı somun günde 60 tane çıkar ve biter. Sabahtan yazın, 19:00'a kadar adınıza beklesin.",
+      "description": "750 g · 160 TL",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/mahalle/ayirt__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/mahalle/ayirt__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "mahalle/eksi",
+      "headline": "Un. Su. Tuz.",
+      "text": "Ekşi mayalı somunda 3 şey var: un, su, tuz. Hamur 24 saat bekler; içine hazır maya girmez.",
+      "description": "Her gün 08:30 fırını",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/mahalle/eksi__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/mahalle/eksi__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    },
+    {
+      "id": "mahalle/ikindi",
+      "headline": "16:00'da çörek çıkar",
+      "text": "16:00'da tahinli çörek fırından çıkar. İkindi tabağı: tahinli çörek, 2 un kurabiyesi ve çay, 110 TL.",
+      "description": "İkindi tabağı 110 TL",
+      "cta": "WhatsApp Mesajı Gönder",
+      "frames": [
+        {
+          "image": "showcase/ads/mahalle/ikindi__ana__feed_4x5.webp",
+          "placement": "feed_4x5",
+          "unit": "ana"
+        },
+        {
+          "image": "showcase/ads/mahalle/ikindi__ana__story_9x16.webp",
+          "placement": "story_9x16",
+          "unit": "ana"
+        }
+      ]
+    }
+  ]
 }
