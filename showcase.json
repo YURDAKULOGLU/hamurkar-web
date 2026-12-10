@@ -14,15 +14,8 @@
   "accent": "#F4C542",
   "reels": [
     {
-      "id": "adiniza-bekler",
-      "title": "Adınıza bekler",
-      "video": "showcase/reels/adiniza-bekler.mp4",
-      "poster": "showcase/reels/adiniza-bekler.webp",
-      "seconds": 13.4
-    },
-    {
       "id": "firinin-saati",
-      "title": "Fırının saati",
+      "title": "Fırının saati bellidir",
       "video": "showcase/reels/firinin-saati.mp4",
       "poster": "showcase/reels/firinin-saati.webp",
       "seconds": 14.6
@@ -33,6 +26,13 @@
       "video": "showcase/reels/un-su-tuz.mp4",
       "poster": "showcase/reels/un-su-tuz.webp",
       "seconds": 13.0
+    },
+    {
+      "id": "adiniza-bekler",
+      "title": "Ekmeğiniz adınıza bekler",
+      "video": "showcase/reels/adiniza-bekler.mp4",
+      "poster": "showcase/reels/adiniza-bekler.webp",
+      "seconds": 13.4
     }
   ],
   "ads": [
